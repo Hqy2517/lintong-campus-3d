@@ -4,7 +4,7 @@
 
 ## 中文
 
-**乐天出品 · Blender 模型 V4.4 / 网页第 8 版**  
+**乐天出品 · 公开漫游：V4.4（网页第 8 版） · 最新 Blender 下载：V4.6**  
 独立制作的校园地图与三维漫游，非学校官网。试着搜索「南环操场」，点选「骊霞体育场 · 南环操场」，就能对照俯视图和跑道近景，或从附近道路开始步行。
 
 ### Blender 建模说明
@@ -15,17 +15,21 @@
 
 ### Blender 模型下载
 
-建议从 **V4.4** 开始，它与当前网页第 8 版对应。打开对应的 GitHub Release，在 **Assets** 下下载名为 `XPU-Lintong-…-public.zip` 的项目附件，其中包含可编辑的 `.blend` 和署名说明。请不要选择 GitHub 自动生成的 **Source code (zip)** 或 **Source code (tar.gz)**：它们是仓库快照，不是 Blender 模型包。
+下载可编辑工程推荐 **V4.6**。当前公开校园漫游仍使用 **V4.4（网页第 8 版）**；如需与网页一致，请下载 V4.4。打开对应的 GitHub Release，在 **Assets** 下下载名为 `XPU-Lintong-…-public.zip` 的项目附件，其中包含可编辑的 `.blend` 和署名说明。请不要选择 GitHub 自动生成的 **Source code (zip)** 或 **Source code (tar.gz)**：它们是仓库快照，不是 Blender 模型包。
 
 | 版本 | 这一版的内容 |
 | --- | --- |
-| [V4.4（推荐）](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.4) | 修正南环操场跑道与车道的交叠，复查并调整多处道路旁的绿篱、树干和灯座；与当前网页模型对应。 |
+| [V4.6（最新，推荐）](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.6) | 参照影片细化镜池反光、池岸绿篱、图书馆广场石缝和校名楼立面。 |
+| [V4.5](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.5) | 细化图书馆幕墙与雨棚、北门步道与庭灯，以及两座体育场的球网和看台。 |
+| [V4.4（与网页一致）](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.4) | 修正南环操场跑道与车道的交叠，复查并调整多处道路旁的绿篱、树干和灯座；与当前网页模型对应。 |
 | [V4.3](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.3) | 串联中轴水景两侧的步道与台阶，完善丝霞环道及排球、乒乓球和篮球场；尚未进行 V4.4 的南环操场修正。 |
+| [V4.2](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.2) | 去除示意车，增加暖光夜景，细化道路材质与植被；中轴仍采用旧布局。 |
+| [V4.1](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.1) | 修订图书馆南侧雕塑《问极·仰》。 |
 | [V4.0](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.0) | 加入实体台阶和花岗岩细节，重建综合食堂并加入两处快递驿站；仍采用旧版中轴布置。 |
 | [V3.0](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v3.0) | 加入扫描材质、细化主要建筑立面，并制作远景地形。 |
 | [V2.0](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v2.0) | 北门、图书馆和中轴的早期体块，使用程序化材质，不含图像贴图。 |
 
-V2.0、V3.0、V4.0 是为公开发布整理的历史版本副本，移除了当时的示意车辆。
+V2.0、V3.0、V4.0、V4.1 是为公开发布整理的历史版本副本，移除了当时的示意车辆。
 
 ### 网页体系与操作
 
@@ -59,7 +63,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## English
 
-**Produced by Letian (乐天出品) · Blender model V4.4 / Web release 8**  
+**Produced by Letian (乐天出品) · Public tour: V4.4 (web release 8) · Latest Blender download: V4.6**  
 This independent map and 3D tour is not an official university website. To see the latest track layout, search for `南环操场` and select `骊霞体育场 · 南环操场`. Compare the overhead map with the close-up rendering, or start a walk on the road beside the track.
 
 ### Modeling the campus in Blender
@@ -70,17 +74,21 @@ This independent map and 3D tour is not an official university website. To see t
 
 ### Download the Blender models
 
-Start with **V4.4**, which matches web release 8. Open the corresponding GitHub release and download the `XPU-Lintong-…-public.zip` attachment under **Assets**. It contains an editable `.blend` file and attribution notes. Do not select GitHub’s automatically generated **Source code (zip)** or **Source code (tar.gz)**: these are repository snapshots, not Blender model packages.
+For the editable model, start with **V4.6**. The live campus tour still uses **V4.4 (web release 8)**. Download V4.4 if you need to match the website. Open the corresponding GitHub release and download the `XPU-Lintong-…-public.zip` attachment under **Assets**. It contains an editable `.blend` file and attribution notes. Do not select GitHub’s automatically generated **Source code (zip)** or **Source code (tar.gz)**: these are repository snapshots, not Blender model packages.
 
 | Version | What's in this version |
 | --- | --- |
-| [V4.4 (recommended)](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.4) | Separates the southern running track from the roads and fixes several roadside overlaps involving hedges, tree trunks and lamp bases. Matches the current web model. |
+| [V4.6 (latest, recommended)](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.6) | Refines pool reflections, clipped hedges, library paving joints and the named teaching block’s façade using footage as reference. |
+| [V4.5](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.5) | Refines the library curtain wall and canopy, north-gate paving and lamps, and the goals and stands at both athletics grounds. |
+| [V4.4 (matches the website)](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.4) | Separates the southern running track from the roads and fixes several roadside overlaps involving hedges, tree trunks and lamp bases. Matches the current web model. |
 | [V4.3](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.3) | Connects the paths and stairs along both sides of the central reflecting pools and refines the Sixia Loop and the volleyball, table tennis and basketball courts. Predates the V4.4 southern track correction. |
+| [V4.2](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.2) | Removes placeholder vehicles, adds a warm-lit night view and refines road and vegetation materials. Retains the earlier central-axis layout. |
+| [V4.1](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.1) | Refines the sculpture *问极·仰* south of the library. |
 | [V4.0](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v4.0) | Models the stairs as geometry, adds granite detailing, rebuilds the dining complex and adds two parcel stations. Retains the earlier central-axis layout. |
 | [V3.0](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v3.0) | Adds scanned surface textures, more detailed façades on major buildings and distant terrain. |
 | [V2.0](https://github.com/huangqianyi2517/lintong-campus-3d/releases/tag/blender-v2.0) | Early geometry for the north gate, library and central axis, with procedural materials and no image textures. |
 
-V2.0, V3.0 and V4.0 are revised copies of historical builds prepared for public release, with the old placeholder vehicles removed.
+V2.0, V3.0, V4.0 and V4.1 are revised copies of historical builds prepared for public release, with the old placeholder vehicles removed.
 
 ### Web interface and controls
 
