@@ -1,6 +1,6 @@
 # 西安工程大学临潼校区 · Lintong Campus, Xi’an Polytechnic University
 
-[中文](#中文) · [English](#english) · [打开校园地图 / Explore the campus](https://huangqianyi2517.github.io/lintong-campus-3d/)
+[中文](#中文) · [English](#english) · [打开校园地图 / Explore the campus](https://hqy2517.github.io/lintong-campus-3d/)
 
 ## 中文
 
